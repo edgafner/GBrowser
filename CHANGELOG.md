@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- 🚀 Updated dependencies (Kotlin 2.5.0, Gradle 9.9.4, MockK 1.14.13)
+
 ## [2026.3.8] - 2026-11-23
 
 ### Changed
