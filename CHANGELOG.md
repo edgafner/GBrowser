@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [2026.3.9] - 2026-12-12
+
 ### Changed
 
 - 🚀 Updated dependencies (Kotlin 2.5.0, Gradle 9.9.4, MockK 1.14.13)
@@ -621,7 +623,8 @@
 
 -- First Jetbrains Public
 
-[Unreleased]: https://github.com/edgafner/GBrowser/compare/v2026.3.8...HEAD
+[Unreleased]: https://github.com/edgafner/GBrowser/compare/v2026.3.9...HEAD
+[2026.3.9]: https://github.com/edgafner/GBrowser/compare/v2026.3.8...v2026.3.9
 [2026.3.8]: https://github.com/edgafner/GBrowser/compare/v2026.3.7...v2026.3.8
 [2026.3.7]: https://github.com/edgafner/GBrowser/compare/v2026.3.6...v2026.3.7
 [2026.3.6]: https://github.com/edgafner/GBrowser/compare/v2026.3.5...v2026.3.6
