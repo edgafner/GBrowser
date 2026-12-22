@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- 🚀 Updated dependencies (Jackson 2.23.1, Develocity 4.6.2)
+
 ## [2026.3.9] - 2026-12-12
 
 ### Changed
